@@ -127,4 +127,4 @@ This project is developed for educational and learning purposes only. The respon
 
 ## Author
 
-**Sravya Reddy Thumma**
+**Divya D**
